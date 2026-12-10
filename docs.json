@@ -1,1 +1,51 @@
-
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Go Local Knowledge Base",
+  "colors": {
+    "primary": "#0B6BB3",
+    "light": "#3B9CD9",
+    "dark": "#0B6BB3"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Overview",
+        "pages": [
+          "about-go-local-net"
+        ]
+      },
+      {
+        "group": "Editorial Standards",
+        "pages": [
+          "editorial-standards"
+        ]
+      },
+      {
+        "group": "Topics",
+        "pages": [
+          "topics/automotive",
+          "topics/health-wellness",
+          "topics/pets"
+        ]
+      },
+      {
+        "group": "Areas",
+        "pages": [
+          "areas/indianapolis",
+          "areas/mobile"
+        ]
+      },
+      {
+        "group": "Featured Businesses",
+        "pages": [
+          "clients/palm-harbor-premier-dental"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "socials": {}
+  }
+}
