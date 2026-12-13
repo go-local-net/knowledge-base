@@ -27,20 +27,27 @@
         "pages": [
           "topics/automotive",
           "topics/health-wellness",
-          "topics/pets"
+          "topics/home-services",
+          "topics/pets",
+          "topics/professional-services",
+          "topics/restaurants",
+          "topics/retail"
         ]
       },
       {
         "group": "Areas",
         "pages": [
           "areas/indianapolis",
-          "areas/mobile"
+          "areas/mobile",
+          "areas/provo"
         ]
       },
       {
         "group": "Featured Businesses",
         "pages": [
-          "clients/palm-harbor-premier-dental"
+          "clients/palm-harbor-premier-dental",
+          "clients/poulin-cooling",
+          "clients/puresmile-orthodontics"
         ]
       }
     ]
