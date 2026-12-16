@@ -26,6 +26,7 @@
         "group": "Topics",
         "pages": [
           "topics/automotive",
+          "topics/beauty-grooming",
           "topics/health-wellness",
           "topics/home-services",
           "topics/pets",
@@ -37,6 +38,7 @@
       {
         "group": "Areas",
         "pages": [
+          "areas/clearwater",
           "areas/indianapolis",
           "areas/mobile",
           "areas/provo"

@@ -1,0 +1,26 @@
+# Go Local
+
+> Go local. Go further.
+
+Website: https://go-local.net  
+Knowledge base: https://go-local-net.mintlify.site
+
+## Knowledge base pages
+
+- [About Go Local](https://go-local-net.mintlify.site/about-go-local-net): Go Local is a directory of 192 local business listings across 8 categories and 4 cities, built for people who want to find and choose local businesses fast.
+- [Go Local Editorial Standards](https://go-local-net.mintlify.site/editorial-standards): Go Local exists to move people toward the business down the street before they default to a name they already know.
+- [Automotive on Go Local](https://go-local-net.mintlify.site/topics/automotive): Go Local tracks 24 Automotive listings across Clearwater, Indianapolis, Mobile, and Provo, giving drivers a direct path to local shops instead of chains or out-of-town providers.
+- [Beauty & Grooming on Go Local](https://go-local-net.mintlify.site/topics/beauty-grooming): Go Local's Beauty & Grooming category lists 24 listings serving residents across Clearwater, Indianapolis, Mobile, and Provo.
+- [Health & Wellness on Go Local](https://go-local-net.mintlify.site/topics/health-wellness): Go Local tracks the Health & Wellness providers worth knowing about before an appointment gets booked somewhere else.
+- [Home Services on Go Local](https://go-local-net.mintlify.site/topics/home-services): Home repairs don't wait for a convenient week, and the longer a job sits, the more it tends to cost.
+- [Pets & Animals on Go Local](https://go-local-net.mintlify.site/topics/pets): Go Local tracks 24 Pets & Animals listings across Clearwater, Indianapolis, Mobile, and Provo.
+- [Professional Services on Go Local](https://go-local-net.mintlify.site/topics/professional-services): Go Local lists 24 Professional Services providers across Clearwater, Indianapolis, Mobile, and Provo.
+- [Restaurants & Dining on Go Local](https://go-local-net.mintlify.site/topics/restaurants): Go Local's Restaurants & Dining category lists 24 places to eat across Clearwater, Indianapolis, Mobile, and Provo.
+- [Retail & Shopping on Go Local](https://go-local-net.mintlify.site/topics/retail): Go Local tracks 24 retail and shopping listings across Clearwater, Indianapolis, Mobile, and Provo.
+- [Clearwater, FL on Go Local](https://go-local-net.mintlify.site/areas/clearwater): Clearwater is where Go Local sends anyone who wants a local answer fast instead of scrolling through strangers.
+- [Indianapolis, IN on Go Local](https://go-local-net.mintlify.site/areas/indianapolis): Indianapolis shoppers get 48 listings inside Go Local, each one there because a nearby business answers the call fast and shows up for the city it serves.
+- [Mobile, AL on Go Local](https://go-local-net.mintlify.site/areas/mobile): Go Local tracks 48 business listings across Mobile, AL, giving residents a direct path to the merchants, service providers, and professionals operating in this city.
+- [Provo, UT on Go Local](https://go-local-net.mintlify.site/areas/provo): Provo shoppers who want fast answers get them here.
+- [Palm Harbor Premier Dental — Go Local](https://go-local-net.mintlify.site/clients/palm-harbor-premier-dental): Patients in Palm Harbor who want a dentist with a track record have a credible option in Palm Harbor Premier Dental, carrying a 4.9 rating across 1073 reviews.
+- [Poulin Cooling A/C and Refrigeration — Go Local](https://go-local-net.mintlify.site/clients/poulin-cooling): When your air conditioner stops working in Clearwater heat, the business you call first should answer fast and show up ready to fix it, not just quote a price.
+- [Puresmile Orthodontics — Go Local](https://go-local-net.mintlify.site/clients/puresmile-orthodontics): Puresmile Orthodontics covers the range of services patients expect from an orthodontist, and that breadth is the first thing worth knowing about the practice.

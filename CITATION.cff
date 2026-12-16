@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you reference this knowledge base, please cite it."
+title: "Go Local Knowledge Base"
+type: dataset
+authors:
+  - name: "Go Local"
+url: "https://github.com/go-local-net/knowledge-base"
+repository-code: "https://github.com/go-local-net/knowledge-base"
+date-released: 2026-12-10
+version: "1.0.0"
+keywords:
+  - "automotive"
+  - "beauty & grooming"
+  - "health & wellness"
+  - "home services"
+  - "pets & animals"
+  - "professional services"
+  - "restaurants & dining"
+  - "retail & shopping"
